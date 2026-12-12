@@ -93,13 +93,3 @@ app/src/main/java/com/example/transportcostcomparator/
 2. Wait for the Gradle sync to finish.
 3. Select an emulator or a USB-connected phone and press **Run**.
 ````[cite: 2, 3, 4]
-
----
-
-### Step 4: Check Rendering and Fix Any Broken Links
-
-1. View `README.md` directly on GitHub (not inside the raw code editor).
-2. Check that every screenshot loads without a broken-image icon. If an image does not load, verify that the path in `![alt](path)` matches the exact folder and file casing in GitHub (GitHub paths are case-sensitive).
-3. If you distribute an APK as mentioned under **Try it on your phone**, go to your repository's **Releases** sidebar on GitHub and click **Draft a new release** to upload the `.apk` file[cite: 2].
-
-*Verification:* Every image in the **Images** tables renders visibly on GitHub, and clicking **Releases** shows your build (or the release section).
