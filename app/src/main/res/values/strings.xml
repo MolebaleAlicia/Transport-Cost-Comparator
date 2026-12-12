@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Transport Cost Comparator</string>
+
+    <!-- TODO: put your own name here -->
+    <string name="developer_name">Developed by: Your Name</string>
+    <string name="loading">Loading...</string>
+
+    <string-array name="transport_types">
+        <item>Private Car</item>
+        <item>Taxi</item>
+        <item>Bus</item>
+        <item>Train</item>
+        <item>Motorcycle</item>
+    </string-array>
+
+    <string name="help_title">Help</string>
+
+    <string name="help_navigate_head">Navigating between screens</string>
+    <string name="help_navigate">Use the Action Bar at the top: Home, Details, Reports and the ? icon (Help). Use the Exit button to close the app.</string>
+
+    <string name="help_calc_head">Performing a calculation</string>
+    <string name="help_calc">On Home tap Start Calculation. Enter the Mode of Transport, the Distance travelled per day (km) and the Cost per kilometre (R/km). Tap the Travel Days field and pick each travel date from the calendar (tap a selected date again to remove it). Choose a Transport Type and tap Calculate &amp; Save.</string>
+
+    <string name="help_save_head">Saving reports</string>
+    <string name="help_save">Every calculation is saved automatically on your phone when you tap Calculate &amp; Save. No internet connection is needed. Open Details to see past reports and tap one to view it. Open Reports for a summary of all saved reports.</string>
+
+    <string name="help_audio_head">Listening to the transport audio</string>
+    <string name="help_audio">On Home tap Listen to Me to play the recording. Tap it again to stop.</string>
+
+    <string name="help_wrong_head">If calculations appear incorrect:</string>
+    <string name="help_wrong">Verify all input values.\n\nEnsure a travel date has been selected.\n\nConfirm that distance and cost are numeric values.\n\nSave the calculation before viewing reports.</string>
+</resources>
