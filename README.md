@@ -12,11 +12,11 @@ Download the latest APK from the repository's Releases page, tap the file, allow
 
 | Home | Usage details | Dates picked |
 | :---: | :---: | :---: |
-| ![Home](screenshots/home.png) | ![Usage details](screenshots/usage-details.png) | ![Dates picked](screenshots/dates-picked.png) |
+| ![Home](screenshots/home.jpeg) | ![Usage details](screenshots/usage-details.jpeg) | ![Dates picked](screenshots/dates-picked.jpeg) |
 
 | Transport report | Saved reports | Reports summary |
 | :---: | :---: | :---: |
-| ![Transport report](screenshots/transport-report.png) | ![Saved reports](screenshots/saved-reports.png) | ![Reports summary](screenshots/reports-summary.png) |
+| ![Transport report](screenshots/transport-report.jpeg) | ![Saved reports](screenshots/saved-reports.jpeg) | ![Reports summary](screenshots/reports-summary.jpeg) |
 
 ## Features
 
